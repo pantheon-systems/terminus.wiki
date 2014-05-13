@@ -6,6 +6,6 @@ At a high level, the CLI seeks to allow terminal interface and scriptable automa
 
 ### TODO:
 
-* API Documentation
-* Re-factored Authentication
-* Code guidelines
+* [API Documentation]
+* [Re-factored Authentication]
+* [Code guidelines]
