@@ -1,0 +1,26 @@
+## Basic Installation
+
+Installing Terminus 2.0 is simple. Just run this in your favorite terminal client:
+
+```curl https://github.com/pantheon-systems/cli/releases/download/0.0.5-alpha/terminus.phar -L -o /usr/local/bin/terminus && chmod +x /usr/local/bin/terminus```
+
+In this command ```0.0.5-alpha``` corresponds to the version you are using. To roll-back to a previous version just change it to 0.0.4-alpha. 
+
+
+## Bleeding edge installation 
+
+If you want to contribute to the project the best way to install is to fork the branch and then git clone your fork. You will also need composer installed in your dev environment ([install composer](https://getcomposer.org/doc/00-intro.md)). For instance: 
+
+```git clone git@github.com:mikevanwinkle/cli.git ~/cli && cd ~/cli && composer update && scripts/build.sh```
+
+You will now have a file in ```builds/terminus.phar```. You can copy that to your usr bin:
+
+```cp builds/terminus.phar /usr/bin/terminus && chmod +x /usr/bin/terminus```
+
+## Developing
+Since a .phar file is a binary representation of the project, changes you make to the code will not be used unless you rebuild with the process above. 
+
+Alternatively you can invoke and test php code directly by running: 
+```php php/boot-fs.php command subcommand args```
+
+This will save you having to rebuild the phar file on every small change
