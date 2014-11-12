@@ -1,10 +1,10 @@
 # Sites 
-```usage: terminus sites create
+usage: terminus sites create
    or: terminus sites delete
-   or: terminus sites show [--nocache] [--bash] [--json]```
+   or: terminus sites show [--nocache] [--bash] [--json]
 
 # Single site
-```usage: terminus site backup-make --env=<env> --site=<site> [--code] [--files] [--db]
+usage: terminus site backup-make --env=<env> --site=<site> [--code] [--files] [--db]
    or: terminus site backups --site=<site> [--env=<env>] [--nocache] [--latest]
    or: terminus site branch-create --site=<site> --branch=<branch>
    or: terminus site clear-caches --site=<site> [--env=<env>]
@@ -22,4 +22,3 @@
    or: terminus site upstream-info --site=<site>
    or: terminus site upstream-updates --site=<site> [--apply-to=<env>]
    or: terminus site wipe --site=<site> [--env=<env>]
-```
