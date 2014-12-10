@@ -11,11 +11,15 @@ In this command ```0.1.0-beta``` corresponds to the version you are using. To ro
 
 If you want to contribute to the project the best way to install is to fork the branch and then git clone your fork. You will also need composer installed in your dev environment ([install composer](https://getcomposer.org/doc/00-intro.md)). For instance: 
 
-```git clone git@github.com:mikevanwinkle/cli.git ~/cli && cd ~/cli && composer update && scripts/build.sh```
+```git clone git@github.com:pantheon-systems/cli.git ~/cli && cd ~/cli && composer update && scripts/build.sh```
 
-You will now have a file in ```builds/terminus.phar```. You can copy that to your usr bin:
+You will now have a file in ```builds/terminus```. You can copy that to your usr bin:
 
-```cp builds/terminus.phar /usr/bin/terminus && chmod +x /usr/bin/terminus```
+```cp builds/terminus /usr/local/bin/terminus```
+
+For active development, you may want to symlink to your most current build:
+
+```ln -s $PWD/builds/terminus /usr/local/bin/terminus```
 
 ## Developing
 Since a .phar file is a binary representation of the project, changes you make to the code will not be used unless you rebuild with the process above. 
