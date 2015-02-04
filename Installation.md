@@ -2,9 +2,9 @@
 
 Installing Terminus 2.0 is simple. Just run this in your favorite terminal client:
 
-```sudo curl https://github.com/pantheon-systems/cli/releases/download/0.3.4-beta/terminus.phar -L -o /usr/local/bin/terminus && sudo chmod +x /usr/local/bin/terminus```
+```sudo curl https://github.com/pantheon-systems/cli/releases/download/0.4-beta/terminus.phar -L -o /usr/local/bin/terminus && sudo chmod +x /usr/local/bin/terminus```
 
-In this command ```0.3.4-beta``` corresponds to the version you are using. To roll-back to a previous version just change it to 0.3.3-beta. 
+In this command ```0.4-beta``` corresponds to the version you are using. To roll-back to a previous version just change it to 0.3.4-beta. 
 
 
 ## Bleeding edge installation 
@@ -25,6 +25,6 @@ For active development, you may want to symlink to your most current build:
 Since a .phar file is a binary representation of the project, changes you make to the code will not be used unless you rebuild with the process above. 
 
 Alternatively you can invoke and test php code directly by running: 
-```php php/boot-fs.php command subcommand args```
+```bin/terminus command subcommand args```
 
 This will save you having to rebuild the phar file on every small change
