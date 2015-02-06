@@ -14,6 +14,7 @@ usage: terminus cli cache-clear
    or: terminus cli cmd-dump
    or: terminus cli cmd-dump
    or: terminus cli cmd-dump
+```
 # Sites
 ``` 
 usage: terminus sites aliases [--print] [--location=<location>]
