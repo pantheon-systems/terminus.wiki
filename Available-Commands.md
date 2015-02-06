@@ -10,10 +10,13 @@ See 'terminus help auth <command>' for more information on a specific command.
 ```
 usage: terminus cli cache-clear
    or: terminus cli cmd-dump
-   or: terminus cli cmd-dump
-   or: terminus cli cmd-dump
-   or: terminus cli cmd-dump
-   or: terminus cli cmd-dump
+   or: terminus cli completions
+   or: terminus cli info
+   or: terminus cli param-dump
+   or: terminus cli session-clear
+   or: terminus cli session-dump
+   or: terminus cli version
+
 ```
 # Sites
 ``` 
