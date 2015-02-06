@@ -1,28 +1,63 @@
+# Authentication
+```
+usage: terminus auth login [<email>] [--password=<value>] [--debug]
+   or: terminus auth logout
+   or: terminus auth whoami
+
+See 'terminus help auth <command>' for more information on a specific command.
+```
+
 # Sites
 ``` 
-usage: terminus sites create
-   or: terminus sites delete
-   or: terminus sites show [--nocache] [--bash] [--json]
+usage: terminus sites aliases [--print] [--location=<location>]
+   or: terminus sites create [--product=<productid>] [--name=<name>] [--label=<label>] [--org=<org>] [--import=<url>]
+   or: terminus sites create-from-import
+   or: terminus sites delete --site=<site> [--all] [--force]
+   or: terminus sites list
+
+See 'terminus help sites <command>' for more information on a specific command.
 ```
 
 # Single site
 ```
-usage: terminus site backup-make --env=<env> --site=<site> [--code] [--files] [--db]
-   or: terminus site backups --site=<site> [--env=<env>] [--nocache] [--latest]
-   or: terminus site branch-create --site=<site> --branch=<branch>
-   or: terminus site clear-caches --site=<site> [--env=<env>]
-   or: terminus site clone-env --site=<site> [--from-env] [--to-env] [--db] [--files]
-   or: terminus site create-env --site=<site> --env=<env>
-   or: terminus site deploy --site=<site> [--env=<env>] [--cc] [--update]
-   or: terminus site diffstat --site=<site> --env=<env> [--filter] [--nocache] [--bash]
-   or: terminus site environments --site=<site>
-   or: terminus site get-backup --site=<site> [--env=<env>] [--element=<code|files|db>] [--to-directory=<directory>]
-   or: terminus site import --site=<site> --url=<url>
-   or: terminus site info --site=<site> [--nocache] [--bash]
-   or: terminus site jobs --site=<site>
-   or: terminus site load-backup --site=<site> [--env=<env>] [--element=<code|files|db>] [--to-directory=<directory>]
-   or: terminus site mount --site=<site> --destination=<path> [--env=<env>]
-   or: terminus site upstream-info --site=<site>
-   or: terminus site upstream-updates --site=<site> [--apply-to=<env>]
-   or: terminus site wipe --site=<site> [--env=<env>]
+usage: terminus site attributes [--site=<site>] [--env=<env>]
+   or: terminus site backup <get|load|create> [--site=<site>] [--env=<env>] [--element=<code|files|db>] [--to-directory=<directory>] [--latest]
+   or: terminus site branch-create [--site=<site>] --branch=<branch>
+   or: terminus site clear-caches [--site=<site>] [--env=<env>]
+   or: terminus site clone-env [--site=<site>] [--from-env] [--to-env] [--db] [--files]
+   or: terminus site code <log|branches|branch-create|diffstat|commit> [--site=<site>] [--env=<env>] [--message=<message>] [--branchname=<branchname>]
+   or: terminus site connection-mode [--site=<site>] [--env=<env>] [--set=<value>]
+   or: terminus site create-env [--site=<site>] [--env=<env>] [--from-env=<env>]
+   or: terminus site dashboard [--site=<site>]
+   or: terminus site delete-env [--site=<site>] [--env=<env>]
+   or: terminus site deploy [--site=<site>] [--env=<env>] [--from=<env>] [--cc] [--updatedb] [--note=<note>]
+   or: terminus site environments [--site=<site>]
+   or: terminus site hostnames <list|add|remove> [--site=<site>] --env=<env> [--hostname=<hostname>]
+   or: terminus site import [--site=<site>] --url=<url>
+   or: terminus site info [--site=<site>] [--field=<field>]
+   or: terminus site instrument [--site=<site>] [--change-to-org=<org>]
+   or: terminus site jobs [--site=<site>]
+   or: terminus site lock <info|add|remove> [--site=<site>] [--env=<env>] [--username=<username>] [--password=<password>]
+   or: terminus site mount [--site=<site>] --destination=<path> [--env=<env>]
+   or: terminus site new-relic [--site=<site>]
+   or: terminus site notifications [--site=<site>]
+   or: terminus site organizations <list|add|remove> [--site=<site>] [--org=<org>] [--role=<role>]
+   or: terminus site owner [--site=<site>] [--set=<value>]
+   or: terminus site redis <clear> [--site=<site>] [--env=<env>]
+   or: terminus site service-level [--site=<site>] [--set=<value>]
+   or: terminus site team <list|add-member|remove-member> [--site=<site>] [--member=<email>]
+   or: terminus site upstream-info [--site=<site>]
+   or: terminus site upstream_updates [--site=<site>] [--update=<env>]
+   or: terminus site wake [--site=<site>] [--env=<env>]
+   or: terminus site wipe [--site=<site>] [--env=<env>]
+
+See 'terminus help site <command>' for more information on a specific command.
+```
+
+# Organizations
+```
+usage: terminus organizations list
+   or: terminus organizations sites [--org=<org>] [--add=<site>] [--remove=<site>]
+
+See 'terminus help organizations <command>' for more information on a specific command.
 ```
