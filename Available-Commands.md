@@ -6,7 +6,14 @@ usage: terminus auth login [<email>] [--password=<value>] [--debug]
 
 See 'terminus help auth <command>' for more information on a specific command.
 ```
-
+# CLI
+```
+usage: terminus cli cache-clear
+   or: terminus cli cmd-dump
+   or: terminus cli cmd-dump
+   or: terminus cli cmd-dump
+   or: terminus cli cmd-dump
+   or: terminus cli cmd-dump
 # Sites
 ``` 
 usage: terminus sites aliases [--print] [--location=<location>]
@@ -60,4 +67,34 @@ usage: terminus organizations list
    or: terminus organizations sites [--org=<org>] [--add=<site>] [--remove=<site>]
 
 See 'terminus help organizations <command>' for more information on a specific command.
+```
+
+# Global Parameters
+```
+  --interactive
+      Gather input interactively
+
+  --verbose
+      Show verbose output
+
+  --colorize
+      Use color in output
+
+  --silent
+      Suppress output
+
+  --json
+      Force json output
+
+  --nocache
+      Bypass cache
+
+  --debug
+      Get debug output
+
+  --bash
+      Bash-friendly output
+
+  --yes
+      Answer yes to all prompts
 ```
