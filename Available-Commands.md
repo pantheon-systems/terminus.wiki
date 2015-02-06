@@ -73,6 +73,38 @@ usage: terminus organizations list
 See 'terminus help organizations <command>' for more information on a specific command.
 ```
 
+# Drush
+```
+usage: terminus drush <commands> [--<flag>=<value>] --site=<site> [--env=<environment>]
+
+<commands>...
+    The Drush commands you intend to run.
+
+[--<flag>=<value>]
+    Additional Drush flag(s) to pass in to the command.
+
+--site=<site>
+    The name (DNS shortname) of your site on Pantheon.
+
+[--env=<environment>]
+    Your Pantheon environment. Default: dev
+```
+# WP
+```
+usage: terminus wp <commands> [--<flag>=<value>] --site=<site> [--env=<environment>]
+
+<commands>...
+    The WP-CLI commands you intend to run.
+
+[--<flag>=<value>]
+    Additional WP-CLI flag(s) to pass in to the command.
+
+--site=<site>
+    The name (DNS shortname) of your site on Pantheon.
+
+[--env=<environment>]
+    Your Pantheon environment. Default: dev
+```
 # Global Parameters
 ```
   --interactive
