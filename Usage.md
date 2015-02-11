@@ -21,7 +21,7 @@ Currently the command-set exposed by the Pantheon CLI is limited:
 
 [[Available Commands]]
 
-But we you can keep track of the planned features here:
+But you can keep track of the planned features here:
 
 [[Planned Features]]
 
