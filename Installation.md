@@ -2,9 +2,9 @@
 
 Installing Terminus 2.0 is simple. Just run this in your favorite terminal client:
 
-```sudo curl https://github.com/pantheon-systems/cli/releases/download/0.5.0/terminus.phar -L -o /usr/local/bin/terminus && sudo chmod +x /usr/local/bin/terminus```
+```sudo curl https://github.com/pantheon-systems/cli/releases/download/0.5.1/terminus.phar -L -o /usr/local/bin/terminus && sudo chmod +x /usr/local/bin/terminus```
 
-In this command ```0.5.0``` corresponds to the version you are using. To roll-back to a previous version just change it to 0.4-beta. 
+In this command ```0.5.1``` corresponds to the version you are using. To roll-back to a previous version just change it to 0.4-beta. 
 
 
 ## Bleeding edge installation 
