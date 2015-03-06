@@ -31,4 +31,4 @@ This will save you having to rebuild the phar file on every small change
 
 ## Composer
 
-Terminus is available from [Packagist](https://packagist.org/packages/terminus/terminus). Add is to your project with ```composer require terminus/terminus '*'```
+Terminus this available from [Packagist](https://packagist.org/packages/terminus/terminus). Add is to your project with ```composer require terminus/terminus '*'```
