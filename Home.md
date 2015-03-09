@@ -7,7 +7,7 @@ At a high level, the CLI seeks to allow terminal interface and scriptable automa
 ## Where to start? 
 * [[Installation]]
 * [[Usage]]
-* [[Known Issues]]
+* [Known Issues](https://github.com/pantheon-systems/cli/issues)
 * [[Planned Features]]
 
 ### TODO:
