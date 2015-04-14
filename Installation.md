@@ -6,7 +6,7 @@ Installing Terminus 2.0 is simple. Just run this in your favorite terminal clien
 
 In this command ```0.5.5``` corresponds to the version you are using. To roll-back to a previous version just change it to 0.4-beta.
 
-To get started with Terminus 2.0 you must first authenticate:
+**To get started with Terminus 2.0 you must first authenticate:**
 
 ```
 terminus auth login
@@ -24,7 +24,7 @@ terminus sites show
 | new-wp-spinup      | wordpress | free          | c33df3d3-deae-48ac-b4e1-97e36ea1ba34 |
 +--------------------+-----------+---------------+--------------------------------------+
 ```
-More ([usage information](https://github.com/pantheon-systems/cli/wiki/Usage))
+More [usage information](https://github.com/pantheon-systems/cli/wiki/Usage)
 
 
 ## Curl Dependency
