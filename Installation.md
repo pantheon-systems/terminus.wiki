@@ -27,9 +27,16 @@ terminus sites show
 More [usage information](https://github.com/pantheon-systems/cli/wiki/Usage)
 
 
-## Curl Dependency
+## Dependencies
 
-Terminus requires curl to be installed and available on the command-line.
+Terminus requires php and curl to be installed and available on the command-line.
+
+At the very least you need these packages installed:
+
+```
+php5-cli
+php5-curl
+```
 
 ## Bleeding edge installation 
 
