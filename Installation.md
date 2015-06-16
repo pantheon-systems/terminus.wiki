@@ -41,7 +41,7 @@ At the very least you need these packages installed:
 
 ## Bleeding Edge & Development 
 
-To use Terminus HEAD, you should clone this repository and run terminus directly. Be sure you have the dependencies above installed
+To use Terminus HEAD, you should clone this repository and run terminus directly. Be sure you have the dependencies above installed.
 
 ```bash
 # Clone the repository; or fork and clone if you plan on contributing code
