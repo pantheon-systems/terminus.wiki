@@ -1,6 +1,6 @@
 ## Basic Installation
 
-Installing Terminus 2.0 is simple. Just run this in your favorite terminal client:
+Installing Terminus is simple. Just run this in your favorite terminal client:
 
 ```bash
 $ curl https://github.com/pantheon-systems/cli/releases/download/0.5.5/terminus.phar -L -o /usr/local/bin/terminus && chmod +x /usr/local/bin/terminus
@@ -10,7 +10,7 @@ In this command `0.5.5` corresponds to the version you are using. To roll-back t
 
 **To get started with Terminus 2.0 you must first authenticate:**
 
-```
+```bash
 terminus auth login
 Your email address?: josh@getpantheon.com
 Your dashboard password (input will not be shown):
@@ -26,8 +26,8 @@ terminus sites show
 | new-wp-spinup      | wordpress | free          | c33df3d3-deae-48ac-b4e1-97e36ea1ba34 |
 +--------------------+-----------+---------------+--------------------------------------+
 ```
-More [usage information](https://github.com/pantheon-systems/cli/wiki/Usage)
 
+More [usage information](https://github.com/pantheon-systems/cli/wiki/Usage)
 
 ## Dependencies
 
@@ -52,7 +52,6 @@ composer install
 
 # Run terminus directly (from the directory you cloned the repo)
 bin/terminus
-
 
 ## OPTIONAL ## 
 
