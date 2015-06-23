@@ -32,7 +32,7 @@ See 'terminus help sites <command>' for more information on a specific command.
 # Single site
 ```
 usage: terminus site attributes [--site=<site>] [--env=<env>]
-   or: terminus site backup <get|load|create> [--site=<site>] [--env=<env>] [--element=<code|files|db|all>] [--to-directory=<directory>] [--latest]
+   or: terminus site backup <get|load|create|list> [--site=<site>] [--env=<env>] [--element=<code|files|db|all>] [--to-directory=<directory>] [--latest]
    or: terminus site branch-create [--site=<site>] --branch=<branch>
    or: terminus site clear-caches [--site=<site>] [--env=<env>]
    or: terminus site clone-env [--site=<site>] [--from-env] [--to-env] [--db] [--files]
