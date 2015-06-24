@@ -21,6 +21,8 @@ Currently the command-set exposed by the Pantheon CLI is limited:
 
 [[Available Commands]]
 
+[[Terminus Command Comparison]]
+
 But you can keep track of the planned features here:
 
 [[Planned Features]]
