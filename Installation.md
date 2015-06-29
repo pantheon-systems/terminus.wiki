@@ -45,9 +45,11 @@ To use Terminus HEAD, you should clone this repository and run terminus directly
 
 ```bash
 # Clone the repository; or fork and clone if you plan on contributing code
-git clone git@github.com:pantheon-systems/cli.git
+cd $HOME (replace $HOME with the directory where you would like to install)
+git clone https://github.com/pantheon-systems/cli.git pantheon-cli
 
 # Install the composer dependencies
+cd pantheon-cli
 composer install
 
 # Run terminus directly (from the directory you cloned the repo)
@@ -55,8 +57,14 @@ bin/terminus
 
 ## OPTIONAL ## 
 
-# For ease of development, alias it in your .bashrc/.bash_profile
-alias terminus="PATH_TO_TERMINUS/bin/terminus"
+# For ease of development, alias it or set the path in your .bashrc (Linux) / .bash_profile (MAC)
+alias terminus="$HOME/pantheon-cli/bin/terminus"
+or
+export PATH="$PATH:$HOME/pantheon-cli/bin"
+## Linux ##
+source ~/.bashrc
+## MAC ##
+source ~/.bash_profile
 
 # then invoke it
 terminus
