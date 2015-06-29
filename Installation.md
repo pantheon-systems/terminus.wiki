@@ -57,13 +57,14 @@ bin/terminus
 
 ## OPTIONAL ## 
 
-# For ease of development, alias it or set the path in your .bashrc (Linux) / .bash_profile (MAC)
+# For ease of development, alias it or set the path
+# in your ~/.bashrc (Linux) / ~/.bash_profile (MAC)
 alias terminus="$HOME/pantheon-cli/bin/terminus"
 or
 export PATH="$PATH:$HOME/pantheon-cli/bin"
-## Linux ##
+# Linux
 source ~/.bashrc
-## MAC ##
+# MAC
 source ~/.bash_profile
 
 # then invoke it
