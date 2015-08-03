@@ -32,6 +32,6 @@ These represent resources and collections of resources on the platform, for exam
 
 **Collections**:
 - `models` property: this is an associative array of Model Resources keyed off of the model's ID
-- `fetch() method: Fetches the collection of models from the API, transforming the data into Models, and inserting them into the `$this->models`
+- `fetch()` method: Fetches the collection of models from the API, transforming the data into Models, and inserting them into the `$this->models`
 - `get(id)` function: Returns the Model with the corresponding ID or returns null
 - `all()` funciton: Returns all models as an indexed array 
