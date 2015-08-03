@@ -15,7 +15,7 @@ ApplicationCommand (currently called class-terminus-command.php)
 
 This is the superclass for individual Command files. It contains methods and helpers for processing command-line input, and methods and helpers for formatting output. 
 
-SiteCommand (or other files that live in the commands directory)
+ResourceCommand (e.g. `SiteCommand` and other files that live in the `commands` directory)
 -----------
 
 These are commands that correspond (mostly) to individual resources (or collections of resources) like `user`, `sites`, `site`, etc. These should only be concerned with parsing input, invoking methods on models and collections, and formatting output. Generally they should not be directly emitting API requests and parsing JSON responses; instead Commands should be operating on higher level objects that model resources and Commands should be "telling" those resources to perform actions, rather than "asking" those resources for their state and then the Command fiddling with the data.
