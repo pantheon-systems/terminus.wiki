@@ -43,12 +43,8 @@ At the very least you need these packages installed:
 ### Windows:
 
 [Install Cygwin](https://pantheon.io/docs/articles/local/installing-cygwin-on-windows/) with the following packages:
-- `curl`
-- `openssh` 
-- `php`
-- `php-curl`
-- `php-json`
-- `php-phar` 
+- `curl`, `openssh` in Net category 
+- `php`, `php-curl`, php-json`, `php-phar` in PHP category
 
 ## Bleeding Edge & Development 
 
