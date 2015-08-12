@@ -33,11 +33,16 @@ More [usage information](https://github.com/pantheon-systems/cli/wiki/Usage)
 
 Terminus requires php and curl to be installed and available on the command-line.
 
+### Mac OSX / Linux:
 At the very least you need these packages installed:
 
 - `php5-cli`
 - `php5-curl`
 - [Composer](https://getcomposer.org/download/)
+
+### Windows:
+
+Install Cygwin(https://pantheon.io/docs/articles/local/installing-cygwin-on-windows/) with the following packages (category): `curl`, `openssh` (Net), `php`, `php-curl`, `php-json`, `php-phar` (PHP).
 
 ## Bleeding Edge & Development 
 
