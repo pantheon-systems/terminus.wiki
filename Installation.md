@@ -42,7 +42,7 @@ At the very least you need these packages installed:
 
 ### Windows:
 
-[Install Cygwin](https://pantheon.io/docs/articles/local/installing-cygwin-on-windows/) with the following packages (category):
+[Install Cygwin](https://pantheon.io/docs/articles/local/installing-cygwin-on-windows/) with the following packages:
 - `curl`
 - `openssh` 
 - `php`
