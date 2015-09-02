@@ -8,7 +8,7 @@ $ curl https://github.com/pantheon-systems/cli/releases/download/0.7.1/terminus.
 
 In this command `0.7.1` corresponds to the version you are using. To roll-back to a previous version just change it to the corresponding release number.
 
-**To get started with Terminus 2.0 you must first authenticate:**
+**To get started with Terminus you must first authenticate:**
 
 ```bash
 terminus auth login
