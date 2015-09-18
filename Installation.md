@@ -3,10 +3,10 @@
 Installing Terminus is simple. Just run this in your favorite terminal client:
 
 ```bash
-$ curl https://github.com/pantheon-systems/cli/releases/download/0.7.1/terminus.phar -L -o /usr/local/bin/terminus && chmod +x /usr/local/bin/terminus
+$ curl https://github.com/pantheon-systems/cli/releases/download/0.8.0/terminus.phar -L -o /usr/local/bin/terminus && chmod +x /usr/local/bin/terminus
 ```
 
-In this command `0.7.1` corresponds to the version you are using. To roll-back to a previous version just change it to the corresponding release number.
+In this command `0.8.0` corresponds to the version you are using. To roll-back to a previous version just change it to the corresponding release number.
 
 **To get started with Terminus you must first authenticate:**
 
