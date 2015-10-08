@@ -34,7 +34,7 @@ See 'terminus help sites <command>' for more information on a specific command.
 usage: terminus site attributes [--site=<site>] [--env=<env>]
    or: terminus site backups <get|load|create|list> [--site=<site>] [--env=<env>] [--element=<code|files|db|all>] [--to=<directory>] [--latest]
    or: terminus site branch-create [--site=<site>] --branch=<branch>
-   or: terminus site clear-caches [--site=<site>] [--env=<env>]
+   or: terminus site clear-cache [--site=<site>] [--env=<env>]
    or: terminus site clone-env [--site=<site>] [--from-env] [--to-env] [--db] [--files]
    or: terminus site code <log|branches|branch-create|diffstat|commit> [--site=<site>] [--env=<env>] [--message=<message>] [--branchname=<branchname>]
    or: terminus site connection-mode [--site=<site>] [--env=<env>] [--set=<value>]
