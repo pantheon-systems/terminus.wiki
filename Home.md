@@ -8,7 +8,3 @@ At a high level, the CLI seeks to allow terminal interface and scriptable automa
 * [[Installation]]
 * [[Usage]]
 * [[Known Issues]]
-
-### TODO:
-
-* [[Code guidelines]]
