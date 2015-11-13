@@ -58,7 +58,7 @@ usage: terminus site attributes [--site=<site>] [--env=<env>]
    or: terminus site service-level [--site=<site>] [--set=<value>]
    or: terminus site team <list|add-member|remove-member> [--site=<site>] [--member=<email>]
    or: terminus site upstream-info [--site=<site>]
-   or: terminus site upstream_updates [--site=<site>] [--update=<env>]
+   or: terminus site upstream-updates [--site=<site>] [--update=<env>]
    or: terminus site wake [--site=<site>] [--env=<env>]
    or: terminus site wipe [--site=<site>] [--env=<env>]
 
