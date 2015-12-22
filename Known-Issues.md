@@ -1,15 +1,14 @@
-Non-functional `terminus wp` commands
+Non-functional `terminus wp`/`terminus drush` commands
 -------------------------------------
 
-Terminus executes `wp-cli` commands on the remote server, which is sandboxed for safety. It is therefore unable to access remote services (mysql, redis, solr) or your local filesystem. If you require the following commands, you will need to install wp-cli directly.
+Terminus executes remote commands, `wp-cli` and `drush`, on the remote server, which is sandboxed for security. Therefore, it is unable to access remote services (e.g. MySQL, Redis, Solr) or your local filesystem. If you require the following commands, you will need to install WP-CLI or Drush locally:
 
-- `terminus wp import`
-- `terminus wp db`
+#### WP-CLI
 
-Non-functional `terminus drush` commands
-----------------------------------------
+- `terminus wp 'import'`
+- `terminus wp 'db'`
 
-Because Terminus executes `drush` commands on the remote server, it is unable to access your local file-system. If you require the following commands, you will need to install drush directly and use `terminus drush-aliases` to download connection info.
+#### Drush
 
-- `terminus drush sql-sync`
-- `terminus drush sql-connect`
+- `terminus drush 'sql-sync'`
+- `terminus drush 'sql-connect'`
