@@ -23,7 +23,6 @@ usage: terminus cli cache-clear
 usage: terminus sites aliases [--print] [--location=<location>]
    or: terminus sites create [--product=<productid>] [--name=<name>] [--label=<label>] [--org=<org>] [--import=<url>]
    or: terminus sites create-from-import
-   or: terminus sites delete --site=<site> [--all] [--force]
    or: terminus sites list
 
 See 'terminus help sites <command>' for more information on a specific command.
@@ -39,6 +38,7 @@ usage: terminus site attributes [--site=<site>] [--env=<env>]
    or: terminus site code <log|branches|branch-create|diffstat|commit> [--site=<site>] [--env=<env>] [--message=<message>] [--branchname=<branchname>]
    or: terminus site create-env [--site=<site>] [--env=<env>] [--from-env=<env>]
    or: terminus site dashboard [--site=<site>]
+   or: terminus site delete --site=<site> [--all] [--force]
    or: terminus site delete-env [--site=<site>] [--env=<env>]
    or: terminus site deploy [--site=<site>] [--env=<env>] [--from=<env>] [--cc] [--updatedb] [--note=<note>]
    or: terminus site environments [--site=<site>]
