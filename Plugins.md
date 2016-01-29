@@ -124,7 +124,7 @@ This is a different type of command from those in previous examples. The example
 2. The `__invoke` function has `$args` and `$assoc_args` parameters like subcommands do. They are used in the same manner as with any subcommand.
 
 ## Input Helper
-Terminus comes with an Input helper to aid you in gathering information the user has provided or has yet to provide. 
+Terminus comes with an Input helper to aid you in gathering information the user has provided or has yet to provide. Each descendant of `TerminusCommand` inherits a function called `input()` which returns a constructor-instantiated property which contains an instance of `Input`. The documentation for each input funciton can be found [in the documentation automatically generated for Terminus](https://github.com/pantheon-systems/cli/blob/master/docs/Helpers/Input.md).
 
 ## Outputting
 Each descendant of `TerminusCommand` inherits a function called `output()` which returns the injected `Outputter` object, set with the formatter selected by either settings or a given command. The documentation for each outputter function can be found [in the documentation automatically generated for Terminus](https://github.com/pantheon-systems/cli/blob/master/docs/Outputters/Outputter.php).
