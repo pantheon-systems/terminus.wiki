@@ -133,3 +133,7 @@ The outputter logs to STDOUT. As a rule, we only send to the outputter any resul
 
 ## Logging
 Each descendant of `TerminusCommand` inherits a function called `log()` which returns the injected `Logger` object, set to format the data it is given by either settings or a given command. The logger complies with [PSR-3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md).
+
+# Available Plugins
+* [Terminus Plugin Example](https://github.com/pantheon-systems/cli-plugin-example) - A simple plugin for Terminus-CLI to demonstrate how to add new commands
+* [All Aliases Plugin](https://github.com/pantheon-systems/all-aliases-plugin) - A plugin for Terminus which creates a complete aliases file.
