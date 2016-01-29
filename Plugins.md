@@ -1,8 +1,9 @@
 As of version 1.0.0, you can use third-party plugins for Terminus.
 
-### Installation
+## Installation
 Terminus defaults to looking for plugins in `~/terminus/plugins`. You can change the targeted plugin directory by setting the environment variable `TERMINUS_PLUGINS_DIR` to the directory of your choice.
 
+## Writing Plugins
 ### Directory Structure
 A plugin should have a directory structure like this:
 ```
@@ -10,15 +11,13 @@ PluginName/
   Commands/
     CommandOne.php
     CommandTwo.php
-  LICENSE.txt
+  LICENSE
   PluginName.php
   README.md
   composer.json
 ```
-* The directory must be titled with the **PluginName**.
 * Command classes must go into the **Commands** subdirectory to be located by Terminus.
-* Include license information in **LICENSE.TXT**.
-* The base class of your plugin should be named **PluginName.php**.
+* Include license information in **LICENSE**.
 * Fill out the **README.md** so users will know how to use your plugin.
 * Use Packagist dependencies and include your metadata with **composer.json**.
 
@@ -163,3 +162,5 @@ If present, this will be captured as an `$assoc_args` array member with the key 
 * ` * : Text here`
 
 >The text underneath any of your components will be the help text explaining to users how to use that argument/flag/etc.
+
+For an example plugin see: https://github.com/pantheon-systems/cli-plugin-example
