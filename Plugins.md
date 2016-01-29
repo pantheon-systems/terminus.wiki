@@ -122,3 +122,14 @@ This is a different type of command from those in previous examples. The example
 1. The dispatcher will decide that all words after `terminus drush` without preceding double dashes (`--`) are the **multiple unnamed arguments** mentioned here. Multiple words will be accepted here and all will be fed into `$args`. (e.g. `terminus drush hello world` will run `DrushCommand#__invoke(['hello', 'world'], [])`)
 
 2. The `__invoke` function has `$args` and `$assoc_args` parameters like subcommands do. They are used in the same manner as with any subcommand.
+
+## Input Helper
+Terminus comes with an Input helper to aid you in gathering information the user has provided or has yet to provide. 
+
+## Outputting
+Each descendant of `TerminusCommand` inherits a function called `output()` which returns the injected `Outputter` object, set with the formatter selected by either settings or a given command. The documentation for each outputter function can be found [in the documentation automatically generated for Terminus](https://github.com/pantheon-systems/cli/blob/master/docs/Outputters/Outputter.php).
+
+The outputter logs to STDOUT. As a rule, we only send to the outputter any result which is explicitly asked for from the command. For example, `terminus sites list` would send the list of sites to the outputter, but `terminus site deploy` would send nothing to the outputter since it's a command to act rather than one to reply. Any information not explicitly asked for should be sent to the logger.
+
+## Logging
+Each descendant of `TerminusCommand` inherits a function called `log()` which returns the injected `Logger` object, set to format the data it is given by either settings or a given command. The logger complies with [PSR-3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md).
