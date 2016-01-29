@@ -1,12 +1,12 @@
 As of version 1.0.0, you can use third-party plugins for Terminus.
 
-## Installation
+# Installation
 Terminus defaults to looking for plugins in `~/terminus/plugins`. To install a plugin, download it, extract it, and place the extracted directory in `~/terminus/plugins`. You may need to create this directory if it doesn't exist.
 
 You can change the targeted plugin directory by setting the environment variable `TERMINUS_PLUGINS_DIR` to the directory of your choice.
 
-## Writing Plugins
-### Directory Structure
+# Writing Plugins
+## Directory Structure
 A plugin should have a directory structure like this:
 ```
 PluginName/
@@ -23,146 +23,102 @@ PluginName/
 * Fill out the **README.md** so users will know how to use your plugin.
 * Use Packagist dependencies and include your metadata with **composer.json**.
 
-### Command Syntax
+## Command Syntax
 In order to make use of your commands, you must format the internal documentation in such a way as to permit the Dispatcher to read and make use of it.
 
-#### Parent Classes
-Terminus command classes all extend from either the TerminusCommand or CommandWithSSH classes. If you need to run a command on the Pantheon API via SSH, you should extend your class from CommandWithSSH. Otherwise, TerminusCommand will be the better option for you. CommandWithSSH is, itself, a child of TerminusCommand.
-
-#### Command Name
+#### Command Name / Class Definition
 The command name is indicated by the comment block directly above your class declaration. The word after the @comment tag will become the functional name of your command.
+
 ```
 /**
- * A custom command
+ * Actions to be taken on an individual site [1]
  *
- * @command special
+ * @command site [2]
  */
-class SpecialCommand extends TerminusCommand {
+class SiteCommand extends TerminusCommand { [3]
 ```
-To use this command, a user would enter `terminus special ...`.
+To use this command, a user would enter `terminus site ...` followed by the subcommand and arguments.
+
+1. This is the description of the command. It will appear when you use `terminus help site`.
+
+2. You must name your command using the `@command` tag. This is how you will access your command. You can give your command the same name as another (even core) command to add subcommands to it.
+
+3. We recommend that your command extend from one of our two base command classes, `Terminus\Commands\TerminusCommand` or its descendant, `Terminus\Commands\CommandWithSSH`.
 
 #### Defining Subcommands
-The syntax used here is identical to the syntax used within [WP-CLI](https://github.com/wp-cli/wp-cli). Any argument/flag/action/etc which is in block quotes (`[`, `]`) is not required. If a component not in block quotes is not included, Terminus will err.
+The syntax used here is identical to the syntax used within [WP-CLI](https://github.com/wp-cli/wp-cli). Any argument/flag/action/etc which is in block quotes (`[`, `]`) is not required. If a component not in block quotes is not included upon running the command, Terminus will err.
+
+Any argument preceded by double dashes (`--`) will be passed into the command function in the `$assoc_args` indexed array, the second parameter of the function. Arguments without will be put into the unindexed `$args` array, the first parameter of the function. Any argument which is
+```
+/**
+ * Code-related commands [4]
+ *
+ * <log|branches|diffstat|commit> [5]
+ * : Options are log, branches, diffstat, and commit
+ *
+ * [--site=<site>] [6]
+ * : Name of the site
+ *
+ * [--env=<env>]
+ * : Site environment
+ *
+ * [--message=<message>]
+ * : Message to use when committing on-server changes
+ */
+public function code($args, $assoc_args) { [7]
+```
+4. This is the **description of your subcommand**. It will appear when you use `terminus help site code`.
+
+5. The dispatcher will decide that the first word after `terminus site code` without a preceding double dash (`--`) is the **unnamed argument** mentioned here. The pipes separate all the acceptable options and any other will cause an error. The unnamed argument is delineated by a space or offset by quotes. (e.g. `"this is one arg"` or `thisisonearg`)
+
+6. A **named argument** must be preceded by a double dash, the name of the argument, and string, delineated by a space or offset by quotes. (e.g. `--site="this is one arg"` or `--site=thisisonearg`)
+
+7. If no tag is present to name the command, it will be given the **name** of its function. Here, it is `code`.
 
 ```
 /**
- * A command illustrating how a command is constructed
+ * Show all sites user has access to
  *
- * ## OPTIONS
+ * [--team] [8]
+ * : Filter for sites you are a team member of
  *
- * <required>...
- * : One or more words after the subcommand name, required
+ * [--org=<id>]
+ * : Filter sites you can access via organization
  *
- * [<optional>]
- * : A single word, optional
+ * [--name=<regex>]
+ * : Filter sites you can access by name
  *
- * <pick|one|of|these>
- * : A single word which must be one of the words in the list
+ * [--cached]
+ * : Causes the command to return a cached sites list instead of retrieving anew
  *
- * [--flag]
- * : Filter sites you are a team member of
- *
- * [--arg=<value>]
- * : An optional argument
- *
- * --argument=<with|specific|values>
- * : Force a user to choose one of a specific set of values
- *
- * @subcommand subcommand
- * @alias another-name
+ * @subcommand list [9]
+ * @alias show [10]
  */
-public function subcommand($args, $assoc_args) {
+public function index($args, $assoc_args) {
 ```
+8. A **flag** is a type of named argument which, if present in a command, will be set to `true`. (e.g. `--team` will add `$assoc_args['team'] = true;`)
 
-* ` * A command illustrating how a command is constructed`
+9. You can **name** your subcommand something other than its function name by using the `@subcommand` tag. If you include this, the name of the function will no longer work to access the function by.
 
-  The line at the top will appear as your description in the help section for your command.
-* ` * <required>...`
+10. **Alias** the subcommand with an alternate name with the `@alias` tag. If you use this, both the indicated subcommand name and the alias will work to access the function by.
 
-This captures everything after the subcommand name which does not use double dashes (`--`). It is mutually exclusive with other `<word>...`, `<word|word>`, and `<word>` options and is only displayed with others here for explanation. All words meeting these criteria will be put into the `$args` parameter of the subcommand function.
->   `terminus command subcommand Come`
+```
+/**
+ * Invoke Drush commands on a Pantheon development site
+ *
+ * <commands>... [11]
+ * : The Drush command you intend to run with its arguments, in quotes
+ *
+ * [--site=<site>]
+ * : The name of your site on Pantheon
+ *
+ * [--env=<environment>]
+ * : Your Pantheon environment. (Default is dev)
+ */
+public function __invoke($args, $assoc_args) { [12]
+```
+This is a different type of command from those in previous examples. The example used here is the `terminus drush` command, which is a descendant of CommandWithSSH. With an `__invoke` function, the command does not take subcommands, but 
 
->   will run `Command->subcommand(['Come'], [])`,
+11. The dispatcher will decide that all words after `terminus drush` without preceding double dashes (`--`) are the **multiple unnamed arguments** mentioned here. Multiple words will be accepted here and all will be fed into `$args`. (e.g. `terminus drush hello world` will run `DrushCommand#__invoke(['hello', 'world'], [])`)
 
->   `terminus command subcommand my friends tis`
-
->   will run `Command->subcommand(['my', 'friends', 'tis'], [])`,
-
->   `terminus command subcommand "not to late to seek"`
-
->   will run `Command->subcommand(['not too late to seek'], [])`
-
-* ` * [<optional>]`
-
-This captures a single word in the same way as the previous example does, but only one. It is mutually exclusive with other `<word>...` and `<word>` options and is only displayed here for explanation.
->   `terminus command subcommand a`
-
->   will run `Command->subcommand(['a'], [])`,
-
->   `terminus command subcommand newer world to`
-
->   will err
-
->   `terminus command subcommand "sail beyond the sunset"`
-
->   will run `Command->subcommand(['sail beyond the sunset'], [])`
-
-* ` * <pick|one|of|these>`
-
-This captures a single word in the same way as the previous example does, but only one of the listed ones. It is mutually exclusive with other `<word>...`, `<word|word>`, and `<word>` options and is only displayed with others here for explanation.
->   `terminus command subcommand pick`
-
->   will run `Command->subcommand(['pick'], [])`,
-
->   `terminus command subcommand one of`
-
->   will err,
-
->   `terminus command subcommand "these"`
-
->   will run `Command->subcommand(['these'], [])`
-
-* ` * [--flag]`
-
-If present, this will be captured as an `$assoc_args` array member with the key `flag` and a value of `true`.
->   `terminus command subcommand --flag`.
-
->   will run `Command->subcommand([], ['flag' => true])`,
-
->   `terminus command subcommand --flag=there`
-
->   will err
-
-* ` * [--arg=<value>]`
-
-If present, this will be captured as an `$assoc_args` array member with the key `arg` and a value of whatever comes after the equals sign.
->   `terminus command subcommand --arg=and`
-
->   will run `Command->subcommand([], ['arg' => 'and'])`,
-
->   `terminus command subcommand --arg=the baths of`
->   will err
->   `terminus command subcommand --arg="all the western stars"`
-
->   will run `Command->subcommand([], ['arg' => 'all the western stars'])`
-
-* ` * --argument=<with|specific|values>`
-
-If present, this will be captured as an `$assoc_args` array member with the key `arg` and only one of the listed values. If the value is not one of those listed, Terminus will err.
->   `terminus command subcommand --argument=with`
-
->   will run `Command->subcommand([], ['argument' => 'with'])`,
-
->   `terminus command subcommand --argument="until I die"`
-
->   will err,
-
->   `terminus command subcommand --argument`
-
->   will err
-
-* ` * : Text here`
-
->The text underneath any of your components will be the help text explaining to users how to use that argument/flag/etc.
-
-For an example plugin see: https://github.com/pantheon-systems/cli-plugin-example
+12. The `__invoke` function has `$args` and `$assoc_args` parameters like subcommands do. They are used in the same manner as with any subcommand.
