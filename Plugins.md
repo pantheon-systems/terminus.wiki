@@ -1,7 +1,9 @@
 As of version 1.0.0, you can use third-party plugins for Terminus.
 
 ## Installation
-Terminus defaults to looking for plugins in `~/terminus/plugins`. You can change the targeted plugin directory by setting the environment variable `TERMINUS_PLUGINS_DIR` to the directory of your choice.
+Terminus defaults to looking for plugins in `~/terminus/plugins`. To install a plugin, download it, extract it, and place the extracted directory in `~/terminus/plugins`. You may need to create this directory if it doesn't exist.
+
+You can change the targeted plugin directory by setting the environment variable `TERMINUS_PLUGINS_DIR` to the directory of your choice.
 
 ## Writing Plugins
 ### Directory Structure
