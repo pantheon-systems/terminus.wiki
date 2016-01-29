@@ -51,12 +51,12 @@ The syntax used here is identical to the syntax used within [WP-CLI](https://git
 Any argument preceded by double dashes (`--`) will be passed into the command function in the `$assoc_args` indexed array, the second parameter of the function. Arguments without will be put into the unindexed `$args` array, the first parameter of the function. Any argument which is
 ```
 /**
- * Code-related commands [4]
+ * Code-related commands [1]
  *
- * <log|branches|diffstat|commit> [5]
+ * <log|branches|diffstat|commit> [2]
  * : Options are log, branches, diffstat, and commit
  *
- * [--site=<site>] [6]
+ * [--site=<site>] [3]
  * : Name of the site
  *
  * [--env=<env>]
@@ -65,21 +65,21 @@ Any argument preceded by double dashes (`--`) will be passed into the command fu
  * [--message=<message>]
  * : Message to use when committing on-server changes
  */
-public function code($args, $assoc_args) { [7]
+public function code($args, $assoc_args) { [4]
 ```
-4. This is the **description of your subcommand**. It will appear when you use `terminus help site code`.
+1. This is the **description of your subcommand**. It will appear when you use `terminus help site code`.
 
-5. The dispatcher will decide that the first word after `terminus site code` without a preceding double dash (`--`) is the **unnamed argument** mentioned here. The pipes separate all the acceptable options and any other will cause an error. The unnamed argument is delineated by a space or offset by quotes. (e.g. `"this is one arg"` or `thisisonearg`)
+2. The dispatcher will decide that the first word after `terminus site code` without a preceding double dash (`--`) is the **unnamed argument** mentioned here. The pipes separate all the acceptable options and any other will cause an error. The unnamed argument is delineated by a space or offset by quotes. (e.g. `"this is one arg"` or `thisisonearg`)
 
-6. A **named argument** must be preceded by a double dash, the name of the argument, and string, delineated by a space or offset by quotes. (e.g. `--site="this is one arg"` or `--site=thisisonearg`)
+3. A **named argument** must be preceded by a double dash, the name of the argument, and string, delineated by a space or offset by quotes. (e.g. `--site="this is one arg"` or `--site=thisisonearg`)
 
-7. If no tag is present to name the command, it will be given the **name** of its function. Here, it is `code`.
+4. If no tag is present to name the command, it will be given the **name** of its function. Here, it is `code`.
 
 ```
 /**
  * Show all sites user has access to
  *
- * [--team] [8]
+ * [--team] [1]
  * : Filter for sites you are a team member of
  *
  * [--org=<id>]
@@ -91,22 +91,22 @@ public function code($args, $assoc_args) { [7]
  * [--cached]
  * : Causes the command to return a cached sites list instead of retrieving anew
  *
- * @subcommand list [9]
- * @alias show [10]
+ * @subcommand list [2]
+ * @alias show [3]
  */
 public function index($args, $assoc_args) {
 ```
-8. A **flag** is a type of named argument which, if present in a command, will be set to `true`. (e.g. `--team` will add `$assoc_args['team'] = true;`)
+1. A **flag** is a type of named argument which, if present in a command, will be set to `true`. (e.g. `--team` will add `$assoc_args['team'] = true;`)
 
-9. You can **name** your subcommand something other than its function name by using the `@subcommand` tag. If you include this, the name of the function will no longer work to access the function by.
+2. You can **name** your subcommand something other than its function name by using the `@subcommand` tag. If you include this, the name of the function will no longer work to access the function by.
 
-10. **Alias** the subcommand with an alternate name with the `@alias` tag. If you use this, both the indicated subcommand name and the alias will work to access the function by.
+3. **Alias** the subcommand with an alternate name with the `@alias` tag. If you use this, both the indicated subcommand name and the alias will work to access the function by.
 
 ```
 /**
  * Invoke Drush commands on a Pantheon development site
  *
- * <commands>... [11]
+ * <commands>... [1]
  * : The Drush command you intend to run with its arguments, in quotes
  *
  * [--site=<site>]
@@ -115,10 +115,10 @@ public function index($args, $assoc_args) {
  * [--env=<environment>]
  * : Your Pantheon environment. (Default is dev)
  */
-public function __invoke($args, $assoc_args) { [12]
+public function __invoke($args, $assoc_args) { [2]
 ```
 This is a different type of command from those in previous examples. The example used here is the `terminus drush` command, which is a descendant of CommandWithSSH. With an `__invoke` function, the command does not take subcommands, but 
 
-11. The dispatcher will decide that all words after `terminus drush` without preceding double dashes (`--`) are the **multiple unnamed arguments** mentioned here. Multiple words will be accepted here and all will be fed into `$args`. (e.g. `terminus drush hello world` will run `DrushCommand#__invoke(['hello', 'world'], [])`)
+1. The dispatcher will decide that all words after `terminus drush` without preceding double dashes (`--`) are the **multiple unnamed arguments** mentioned here. Multiple words will be accepted here and all will be fed into `$args`. (e.g. `terminus drush hello world` will run `DrushCommand#__invoke(['hello', 'world'], [])`)
 
-12. The `__invoke` function has `$args` and `$assoc_args` parameters like subcommands do. They are used in the same manner as with any subcommand.
+2. The `__invoke` function has `$args` and `$assoc_args` parameters like subcommands do. They are used in the same manner as with any subcommand.
