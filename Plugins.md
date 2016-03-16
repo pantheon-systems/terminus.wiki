@@ -137,3 +137,4 @@ Each descendant of `TerminusCommand` inherits a function called `log()` which re
 # Available Plugins
 * [Terminus Plugin Example](https://github.com/pantheon-systems/cli-plugin-example) - A simple plugin for Terminus-CLI to demonstrate how to add new commands
 * [All Aliases Plugin](https://github.com/pantheon-systems/all-aliases-plugin) - A plugin for Terminus which creates a complete aliases file.
+* [Pancakes](https://github.com/derimagia/terminus-pancakes) - A plugin to connect to a Pantheon Database through SequelPro.
