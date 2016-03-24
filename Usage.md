@@ -1,4 +1,4 @@
-To get started with Terminus 2.0 you must first authenticate:
+To get started with Terminus you must first authenticate:
 
 ```
 terminus auth login
