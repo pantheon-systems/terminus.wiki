@@ -1,9 +1,26 @@
-As of version 1.0.0, you can use third-party plugins for Terminus.
+The latest versions of Terminus (0.10.3) contain support for third-party plugins for Terminus. This support is being refined for inclusion in version 1.0.
 
 # Installation
-Terminus defaults to looking for plugins in `~/terminus/plugins`. To install a plugin, download it, extract it, and place the extracted directory in `~/terminus/plugins`. You may need to create this directory if it doesn't exist.
+Terminus defaults to looking for plugins in `~/terminus/plugins`. To install a plugin, download it, extract it, and place the extracted directory in `~/terminus/plugins`. You will need to create this directory if it doesn't exist.
 
-You can change the targeted plugin directory by setting the environment variable `TERMINUS_PLUGINS_DIR` to the directory of your choice.
+```bash
+# Install the example plugin to assist with developing your own:
+mkdir -p ~/terminus/plugins
+cd ~/terminus/plugins
+git clone https://github.com/pantheon-systems/cli-plugin-example
+terminus hello
+[2016-03-31 23:56:16] [info] Hello, World!
+```
+You can also change the targeted plugin directory by setting the environment variable `TERMINUS_PLUGINS_DIR` to the directory of your choice.
+
+# Known Plugins
+* [Terminus Plugin Example](https://github.com/pantheon-systems/cli-plugin-example) - A simple plugin for Terminus-CLI to demonstrate how to add new commands
+* [All Aliases Plugin](https://github.com/pantheon-systems/all-aliases-plugin) - A plugin for Terminus which creates a complete aliases file.
+* [Filer](https://github.com/sean-e-dietrich/terminus-filer) - which assists with opening Pantheon sites in many popular SFTP GUI clients.
+* [Sequel Pro](https://github.com/derimagia/terminus-pancakes) - connect to your sites on the Pantheon platform with SequelPro Pro
+* [Backup All](https://github.com/uberhacker/backup-all) - backup all your sites with one command!
+
+Developers are invited to announce new plugins via the [Power Users](https://pantheon.io/docs/power-users/) mailing list. 
 
 # Writing Plugins
 ## Directory Structure
@@ -133,8 +150,3 @@ The outputter logs to STDOUT. As a rule, we only send to the outputter any resul
 
 ## Logging
 Each descendant of `TerminusCommand` inherits a function called `log()` which returns the injected `Logger` object, set to format the data it is given by either settings or a given command. The logger complies with [PSR-3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md).
-
-# Available Plugins
-* [Terminus Plugin Example](https://github.com/pantheon-systems/cli-plugin-example) - A simple plugin for Terminus-CLI to demonstrate how to add new commands
-* [All Aliases Plugin](https://github.com/pantheon-systems/all-aliases-plugin) - A plugin for Terminus which creates a complete aliases file.
-* [Pancakes](https://github.com/derimagia/terminus-pancakes) - A plugin to connect to a Pantheon Database through SequelPro.
