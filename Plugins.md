@@ -17,7 +17,7 @@ You can also change the targeted plugin directory by setting the environment var
 * [Terminus Plugin Example](https://github.com/pantheon-systems/cli-plugin-example) - A simple plugin for Terminus-CLI to demonstrate how to add new commands
 * [All Aliases Plugin](https://github.com/pantheon-systems/all-aliases-plugin) - A plugin for Terminus which creates a complete aliases file.
 * [Filer](https://github.com/sean-e-dietrich/terminus-filer) - which assists with opening Pantheon sites in many popular SFTP GUI clients.
-* [Sequel Pro](https://github.com/derimagia/terminus-pancakes) - connect to your sites on the Pantheon platform with SequelPro Pro
+* [Pancakes](https://github.com/derimagia/terminus-pancakes) - connect to your sites on the Pantheon platform with Sequel Pro (Mac) or HeidiSQL (Windows)
 * [Backup All](https://github.com/uberhacker/backup-all) - backup all your sites with one command!
 
 Developers are invited to announce new plugins via the [Power Users](https://pantheon.io/docs/power-users/) mailing list. 
