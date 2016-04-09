@@ -20,6 +20,7 @@ You can also change the targeted plugin directory by setting the environment var
 * [Pancakes](https://github.com/derimagia/terminus-pancakes) - connect to your sites on the Pantheon platform with Sequel Pro (Mac) or HeidiSQL (Windows)
 * [MySQL Workbench](https://github.com/uberhacker/mysql-workbench) - open any Pantheon site database in MySQL Workbench
 * [Backup All](https://github.com/uberhacker/backup-all) - backup all your sites with one command!
+* [Terminus Plugin Manager](https://github.com/uberhacker/tpm) - manage all your Terminus plugins.
 
 Developers are invited to announce new plugins via the [Power Users](https://pantheon.io/docs/power-users/) mailing list. 
 
