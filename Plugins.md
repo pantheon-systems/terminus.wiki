@@ -47,7 +47,7 @@ PluginName/
 In order to make use of your commands, you must format the internal documentation in such a way as to permit the Dispatcher to read and make use of it.
 
 #### Command Name / Class Definition
-The command name is indicated by the comment block directly above your class declaration. The word after the @comment tag will become the functional name of your command.
+The command name is indicated by the comment block directly above your class declaration. The word after the @command tag will become the functional name of your command.
 
 ```
 /**
