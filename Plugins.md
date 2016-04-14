@@ -7,7 +7,7 @@ Terminus defaults to looking for plugins in `~/terminus/plugins`. To install a p
 # Install the example plugin to assist with developing your own:
 mkdir -p ~/terminus/plugins
 cd ~/terminus/plugins
-git clone https://github.com/pantheon-systems/cli-plugin-example
+git clone https://github.com/pantheon-systems/terminus-plugin-example
 terminus hello
 [2016-03-31 23:56:16] [info] Hello, World!
 ```
