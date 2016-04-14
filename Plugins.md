@@ -34,7 +34,6 @@ PluginName/
     CommandOne.php
     CommandTwo.php
   LICENSE
-  PluginName.php
   README.md
   composer.json
 ```
