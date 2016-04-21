@@ -22,6 +22,8 @@ You can also change the targeted plugin directory by setting the environment var
 * [Backup All](https://github.com/uberhacker/backup-all) - backup all your sites with one command!
 * [Terminus Plugin Manager](https://github.com/uberhacker/tpm) - manage all your Terminus plugins.
 * [Sillyart](https://github.com/pi-ron/silly-art) - view Silly ASCII artwork.
+* [Quicksilver](https://github.com/pantheon-systems/terminus-quicksilver-plugin) - helpers for working with the Quicksilver examples.
+* [Secrets](https://github.com/pantheon-systems/terminus-secrets-plugin) - help managing a private secrets.json file securely in your environments.
 
 Developers are invited to announce new plugins via the [Power Users](https://pantheon.io/docs/power-users/) mailing list. 
 
