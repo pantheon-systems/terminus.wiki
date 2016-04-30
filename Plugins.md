@@ -18,7 +18,6 @@ You can also change the targeted plugin directory by setting the environment var
 * [All Aliases Plugin](https://github.com/pantheon-systems/all-aliases-plugin) - A plugin for Terminus which creates a complete Drush aliases file.
 * [Filer](https://github.com/sean-e-dietrich/terminus-filer) - which assists with opening Pantheon sites in many popular SFTP GUI clients.
 * [Pancakes](https://github.com/derimagia/terminus-pancakes) - connect to your sites on the Pantheon platform with Sequel Pro (Mac) or HeidiSQL (Windows)
-* [MySQL Workbench](https://github.com/uberhacker/mysql-workbench) - open any Pantheon site database in MySQL Workbench
 * [Backup All](https://github.com/uberhacker/backup-all) - backup all your sites with one command!
 * [Terminus Plugin Manager](https://github.com/uberhacker/tpm) - manage all your Terminus plugins.
 * [Sillyart](https://github.com/pi-ron/silly-art) - view Silly ASCII artwork.
