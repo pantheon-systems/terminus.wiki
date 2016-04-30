@@ -20,6 +20,7 @@ You can also change the targeted plugin directory by setting the environment var
 * [Pancakes](https://github.com/derimagia/terminus-pancakes) - connect to your sites on the Pantheon platform with Sequel Pro (Mac) or HeidiSQL (Windows)
 * [Backup All](https://github.com/uberhacker/backup-all) - backup all your sites with one command!
 * [Terminus Plugin Manager](https://github.com/uberhacker/tpm) - manage all your Terminus plugins.
+* [Terminus Plugin Search](https://github.com/uberhacker/tps) - search for Terminus plugins.
 * [Sillyart](https://github.com/pi-ron/silly-art) - view Silly ASCII artwork.
 * [Quicksilver](https://github.com/pantheon-systems/terminus-quicksilver-plugin) - helpers for working with the Quicksilver examples.
 * [Secrets](https://github.com/pantheon-systems/terminus-secrets-plugin) - help managing a private secrets.json file securely in your environments.
