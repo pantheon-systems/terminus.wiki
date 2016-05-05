@@ -21,6 +21,7 @@ You can also change the targeted plugin directory by setting the environment var
 * [Backup All](https://github.com/uberhacker/backup-all) - backup all your sites with one command!
 * [Terminus Plugin Manager](https://github.com/uberhacker/tpm) - manage all your Terminus plugins.
 * [Terminus Plugin Search](https://github.com/uberhacker/tps) - search for Terminus plugins.
+* [Terminus Plugin Help](https://github.com/uberhacker/tph) - get advanced help for plugins.
 * [Terminus Sites Status](https://github.com/uberhacker/tss) - reports the status of all available sites.
 * [Sillyart](https://github.com/pi-ron/silly-art) - view Silly ASCII artwork.
 * [Quicksilver](https://github.com/pantheon-systems/terminus-quicksilver-plugin) - helpers for working with the Quicksilver examples.
