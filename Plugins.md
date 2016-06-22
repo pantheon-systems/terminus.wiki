@@ -27,6 +27,7 @@ You can also change the targeted plugin directory by setting the environment var
 * [Quicksilver](https://github.com/pantheon-systems/terminus-quicksilver-plugin) - helpers for working with the Quicksilver examples.
 * [Secrets](https://github.com/pantheon-systems/terminus-secrets-plugin) - help managing a private secrets.json file securely in your environments.
 * [Lockr](https://github.com/lockr/lockr-terminus) - help manage items in [Lockr](http://lockr.io/) and the Drupal key module.
+* [Omniscient](https://github.com/rvtraveller/terminus-omniscient) - Enable New Relic Pro (for free) on all Pantheon sites you have access to.
 
 Developers are invited to announce new plugins via the [Power Users](https://pantheon.io/docs/power-users/) mailing list. 
 
