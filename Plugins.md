@@ -150,10 +150,10 @@ This is a different type of command from those in previous examples. The example
 2. The `__invoke` function has `$args` and `$assoc_args` parameters like subcommands do. They are used in the same manner as with any subcommand.
 
 ## Input Helper
-Terminus comes with an Input helper to aid you in gathering information the user has provided or has yet to provide. Each descendant of `TerminusCommand` inherits a function called `input()` which returns a constructor-instantiated property which contains an instance of `Input`. The documentation for each input funciton can be found [in the documentation automatically generated for Terminus](https://github.com/pantheon-systems/cli/blob/master/docs/Helpers/Input.md).
+Terminus comes with an Input helper to aid you in gathering information the user has provided or has yet to provide. Each descendant of `TerminusCommand` inherits a function called `input()` which returns a constructor-instantiated property which contains an instance of `Input`. The documentation for each input funciton can be found [in the documentation automatically generated for Terminus](https://github.com/pantheon-systems/terminus/blob/master/docs/Helpers/InputHelper.md).
 
 ## Outputting
-Each descendant of `TerminusCommand` inherits a function called `output()` which returns the injected `Outputter` object, set with the formatter selected by either settings or a given command. The documentation for each outputter function can be found [in the documentation automatically generated for Terminus](https://github.com/pantheon-systems/cli/blob/master/docs/Outputters/Outputter.php).
+Each descendant of `TerminusCommand` inherits a function called `output()` which returns the injected `Outputter` object, set with the formatter selected by either settings or a given command. The documentation for each outputter function can be found [in the documentation automatically generated for Terminus](https://github.com/pantheon-systems/terminus/blob/master/docs/Outputters/Outputter.md).
 
 The outputter logs to STDOUT. As a rule, we only send to the outputter any result which is explicitly asked for from the command. For example, `terminus sites list` would send the list of sites to the outputter, but `terminus site deploy` would send nothing to the outputter since it's a command to act rather than one to reply. Any information not explicitly asked for should be sent to the logger.
 
