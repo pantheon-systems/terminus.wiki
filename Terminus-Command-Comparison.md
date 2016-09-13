@@ -5,7 +5,6 @@ auth login |pantheon-auth|Authenticate against the Pantheon dashboard. Required 
 auth logout |pantheon-logout|Clear any stored session data.
 sites aliases|pantheon-aliases|Update the Pantheon Drush alias file at ~/.drush/pantheon.aliases.drushrc.php.
 sites create |pantheon-site-create|Create a new site on Pantheon
-sites delete |pantheon-site-delete|Delete a site from Pantheon.
 sites hostnames add |pantheon-hostname-add|Add a hostname to a site you control.
 sites hostnames remove |pantheon-hostname-remove|Remove a hostname from a site you control.
 sites list |pantheon-sites|List your Pantheon sites.
@@ -15,6 +14,7 @@ site info |pantheon-site-attributes|Get attributes for a particular site.
 site backup list |pantheon-site-backups|List site backups (and exports).
 site code branch-create |pantheon-site-branch-create|Create Git branch of master for a particular site.
 site code branches |pantheon-site-branch-list|List Git branches for a particular site.
+site delete |pantheon-site-delete|Delete a site from Pantheon.
 site owner |pantheon-site-change-owner|Change the owner of a site.
 site clone-env |pantheon-site-clone|Clone content from one site environment to another.
 site code commit |pantheon-site-commit|Commit changes in an on-server-dev environment.
