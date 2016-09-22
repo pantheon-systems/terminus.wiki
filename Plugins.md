@@ -15,6 +15,7 @@ You can also change the targeted plugin directory by setting the environment var
 
 # Known Plugins
 * [Terminus Plugin Example](https://github.com/pantheon-systems/terminus-plugin-example) - A simple plugin for Terminus-CLI to demonstrate how to add new commands
+* [Terminus-Composer](https://github.com/rvtraveller/terminus-composer) - Terminus Plugin to run Composer commands on a Pantheon sites.
 * [All Aliases Plugin](https://github.com/pantheon-systems/all-aliases-plugin) - A plugin for Terminus which creates a complete Drush aliases file.
 * [Filer](https://github.com/sean-e-dietrich/terminus-filer) - assists with opening Pantheon sites in many popular SFTP GUI clients.
 * [Pancakes](https://github.com/derimagia/terminus-pancakes) - open any Pantheon site database using a SQL GUI client.
