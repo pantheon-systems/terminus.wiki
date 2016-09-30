@@ -25,6 +25,7 @@ You can also change the targeted plugin directory by setting the environment var
 * [Terminus Plugin Help](https://github.com/uberhacker/tph) - get advanced help for plugins.
 * [Terminus Sites Status](https://github.com/uberhacker/tss) - reports the status of all available sites.
 * [Mass Contrib Update](https://github.com/uberhacker/mcu) - perform Drupal contrib module or theme updates.
+* [Mass WordPress Update](https://github.com/DinkumInteractive/mwu) - perform WordPress plugin or theme updates.
 * [Sillyart](https://github.com/pi-ron/silly-art) - view Silly ASCII artwork.
 * [Quicksilver](https://github.com/pantheon-systems/terminus-quicksilver-plugin) - helpers for working with the Quicksilver examples.
 * [Secrets](https://github.com/pantheon-systems/terminus-secrets-plugin) - help managing a private secrets.json file securely in your environments.
