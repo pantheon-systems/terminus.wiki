@@ -31,6 +31,7 @@ You can also change the targeted plugin directory by setting the environment var
 * [Secrets](https://github.com/pantheon-systems/terminus-secrets-plugin) - help managing a private secrets.json file securely in your environments.
 * [Lockr](https://github.com/lockr/lockr-terminus) - help manage items in [Lockr](http://lockr.io/) and the Drupal key module.
 * [Omniscient](https://github.com/rvtraveller/terminus-omniscient) - Enable New Relic Pro (for free) on all Pantheon sites you have access to.
+* [SiteClone](https://github.com/ucb-ist-drupal/SiteClone) - Terminus plugin for cloning a site.
 
 Developers are invited to announce new plugins via the [Power Users](https://pantheon.io/docs/power-users/) mailing list. 
 
