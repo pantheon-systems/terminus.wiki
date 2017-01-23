@@ -1,1 +1,0 @@
-Instructions for installation are here: [https://github.com/pantheon-systems/terminus/blob/master/README.md#installation](https://github.com/pantheon-systems/terminus/blob/master/README.md#installation)
