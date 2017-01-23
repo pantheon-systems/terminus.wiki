@@ -1,4 +1,8 @@
-For more information, see the [README file](https://github.com/pantheon-systems/terminus/blob/master/README.md) or [the Terminus Manual](https://pantheon.io/docs/terminus/).
+For more information about Terminus, see the [README file](https://github.com/pantheon-systems/terminus/blob/master/README.md) or [the Terminus Manual](https://pantheon.io/docs/terminus/).
+
+
+***
+
 
 _Plugin compatibility may vary._
 
