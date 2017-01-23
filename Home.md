@@ -1,1 +1,1 @@
-* [[Introduction|introduction]]
+For more information, see the [README file](https://github.com/pantheon-systems/terminus/blob/master/README.md) or [the Terminus Manual](https://pantheon.io/docs/terminus/).
